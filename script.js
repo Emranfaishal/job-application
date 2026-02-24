@@ -94,7 +94,7 @@ mainContainer.addEventListener('click', function (event) {
     if (event.target.classList.contains('thriving-btn')) {
 
         let cardsNode = event.target.parentNode.parentNode;
-        console.log(cardsNode);
+        // console.log(cardsNode);
         let mobile = cardsNode.querySelector('.mobile').innerText;
         // console.log(mobile);
         let react = cardsNode.querySelector('.react').innerText;
@@ -192,7 +192,6 @@ mainContainer.addEventListener('click', function (event) {
         if (current === 'interviewBtn') {
             interviewAddText();
         }
-
         if (current === 'rejectedBtn') {
             rejectedAddText();
         }
@@ -234,20 +233,17 @@ function interviewAddText() {
                     </div>
 
                     <div class="not-applied">
-
                         <p class="applied bg-gray-200 w-[120px] px-4 py-2">INTERVIEW</p>
-
                         <p class="build text-[#64748B] mt-2">${inter.build}</p>
                     </div>
-
                     <div class="flex gap-5">
                         <button class="thriving-btn border border-green-500 text-green-400 font-bold  px-4 py-2">INTERVIEW</button>
                         <button class="struggling-btn border border-red-500 font-bold px-4 py-2">REJECTED</button>
                     </div>
                 </div>
                 <div>
-                    <button class="deleteBtn text-2xl text-gray-500 p-2 bg-green-100 rounded-full border"><i
-                            class="fa-solid fa-trash-can"></i></button>
+                    <button class="deleteBtn text-2xl text-gray-500 p-2 bg-green-100 rounded-full border">
+                    <i class="fa-solid fa-trash-can"></i></button>
                 </div>
         `
         SectionAdd.appendChild(div)
@@ -273,7 +269,7 @@ function rejectedAddText() {
     for (let reject of rejectedList) {
 
         let div = document.createElement('div');
-        console.log(div);
+        // console.log(div);
         div.className = 'card flex justify-between bg-white rounded-2xl p-8  mb-10'
         div.innerHTML = `
                 <div class="space-y-6">
@@ -285,22 +281,18 @@ function rejectedAddText() {
                         <p class="remote  text-[#64748B]">${reject.remote}</p>
                         <p class="tk text-[#64748B]">${reject.tk}</p>
                     </div>
-
                     <div class="not-applied">
-
                         <p class="applied bg-gray-200 w-[120px] px-4 py-2">REJECTED</p>
-
                         <p class="build text-[#64748B] mt-2">${reject.build}</p>
                     </div>
-
                     <div class="flex gap-5">
                         <button class="thriving-btn border border-green-500 text-green-400 font-bold px-4 py-2">INTERVIEW</button>
                         <button class="struggling-btn border border-red-500 font-bold px-4 py-2">REJECTED</button>
                     </div>
                 </div>
                 <div>
-                    <button class="deleteBtn text-2xl text-gray-500 p-2 bg-green-100 rounded-full border"><i
-                            class="fa-solid fa-trash-can"></i></button>
+                    <button class="deleteBtn text-2xl text-gray-500 p-2 bg-green-100 rounded-full border">
+                    <i class="fa-solid fa-trash-can"></i></button>
                 </div>
         `
         SectionAdd.appendChild(div)
